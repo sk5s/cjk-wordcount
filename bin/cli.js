@@ -201,7 +201,7 @@ async function main() {
   for (const r of results) {
     const prefix = multiple ? `${r.file}：` : "";
     process.stdout.write(
-      `${prefix}中日韓 ${r.cjk} 字｜英文 ${r.words} 詞｜合計 ${r.total}\n`
+      `${prefix}中日韓 ${r.cjk} 字｜英文 ${r.words} 詞｜合計 ${r.total}｜字元 ${r.characters}\n`
     );
 
     if (r.status === "over") {
