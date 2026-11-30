@@ -157,17 +157,6 @@ npm test
 node bin/cli.js --help
 ```
 
-## 發佈到 npm
-
-```bash
-npm view cjk-wordcount     # 回傳 404 代表名字可用
-npm login
-npm publish --dry-run      # 預覽會包含哪些檔案
-npm publish
-```
-
-發佈前建議在 `package.json` 補上 `author`、`repository`、`homepage`，並把 `LICENSE` 裡的版權人改成你自己的名字。版本號發佈後不能覆蓋，改內容要先升版（`npm version patch`）。
-
 ## 授權
 
 MIT
