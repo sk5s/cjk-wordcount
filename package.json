@@ -1,6 +1,6 @@
 {
   "name": "cjk-wordcount",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Count CJK characters and English words in text, HTML or Markdown. Accurate for mixed Chinese/English content, with --min/--max checks and JSON output. Built for AI agents and CI.",
   "bin": {
     "cjk-wordcount": "bin/cli.js"
