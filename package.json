@@ -1,0 +1,35 @@
+{
+  "name": "cjk-wordcount",
+  "version": "1.0.0",
+  "description": "Count CJK characters and English words in text, HTML or Markdown. Accurate for mixed Chinese/English content, with --min/--max checks and JSON output. Built for AI agents and CI.",
+  "bin": {
+    "cjk-wordcount": "bin/cli.js"
+  },
+  "main": "lib/count.js",
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "word-count",
+    "wordcount",
+    "cjk",
+    "chinese",
+    "japanese",
+    "korean",
+    "cli",
+    "markdown",
+    "html",
+    "ai-agent",
+    "llm"
+  ],
+  "license": "MIT"
+}
