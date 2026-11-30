@@ -31,5 +31,11 @@
     "ai-agent",
     "llm"
   ],
+  "author": "sk5s",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sk5s/cjk-wordcount.git"
+  },
+  "homepage": "https://github.com/sk5s/cjk-wordcount#readme",
   "license": "MIT"
 }
